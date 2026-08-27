@@ -1,5 +1,5 @@
 import { Container } from "@/components/ui/Container";
-import { NAV_LINKS } from "@/lib/constants";
+import { BOOKING_URL, NAV_LINKS } from "@/lib/constants";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -51,7 +51,7 @@ export function Footer() {
           <div>
             <p className="text-sm font-semibold text-ink mb-3">Ready to start?</p>
             <a
-              href="https://calendly.com/gmcgaughey54/30min"
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex text-sm font-medium text-primary hover:text-primary-600 transition-colors"

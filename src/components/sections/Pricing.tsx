@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { FadeIn, Stagger, StaggerItem } from "@/components/ui/FadeIn";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { CARE_PLAN, PACKAGES } from "@/lib/constants";
+import { BOOKING_URL, CARE_PLAN, PACKAGES } from "@/lib/constants";
 
 export function Pricing() {
   return (
@@ -14,6 +14,7 @@ export function Pricing() {
       <Container>
         <FadeIn>
           <SectionHeading
+            headingId="pricing-heading"
             eyebrow="Pricing"
             title="Investment that pays for itself in leads"
             description="Straightforward packages. Choose your scope, book a call, and we’ll confirm the best fit before anything starts."
@@ -32,14 +33,13 @@ export function Pricing() {
               >
                 {pkg.popular && (
                   <span className="absolute -top-3 left-6 rounded-full bg-primary px-3 py-0.5 text-xs font-semibold text-white shadow-glow-sm">
-                    Best value
+                    Most popular
                   </span>
                 )}
                 <h3
                   className={`font-display text-xl font-semibold ${
                     pkg.popular ? "text-white" : "text-ink"
                   }`}
-                  {...(pkg.popular ? { id: "pricing-heading" } : {})}
                 >
                   {pkg.name}
                 </h3>
@@ -86,7 +86,7 @@ export function Pricing() {
                   ))}
                 </ul>
                 <Button
-                  href="#cta"
+                  href={BOOKING_URL}
                   variant={pkg.popular ? "primary" : "secondary"}
                   className={`w-full mt-8 ${
                     pkg.popular ? "shadow-glow-sm" : ""

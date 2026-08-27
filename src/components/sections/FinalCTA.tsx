@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { BOOKING_URL } from "@/lib/constants";
 
 export function FinalCTA() {
   return (
@@ -36,7 +37,7 @@ export function FinalCTA() {
                 is the right partner — no pressure, no hard sell.
               </p>
               <div className="mt-8 sm:mt-10">
-                <Button href="mailto:hello@webglow.studio" size="lg" className="shadow-glow">
+                <Button href={BOOKING_URL} size="lg" className="shadow-glow">
                   Book Your Free Strategy Call
                 </Button>
               </div>
