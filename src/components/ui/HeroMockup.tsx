@@ -26,7 +26,7 @@ export function HeroMockup() {
               <span className="h-2 w-2 rounded-full bg-warm-300" />
               <div className="ml-2 flex-1 rounded-md bg-white border border-warm-200 h-5 max-w-[10rem] flex items-center px-2">
                 <span className="text-[8px] text-warm-400 truncate">
-                  premierrealty.example
+                  incompass.com
                 </span>
               </div>
             </div>

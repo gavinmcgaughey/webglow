@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { FadeIn, Stagger, StaggerItem } from "@/components/ui/FadeIn";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { CARE_PLAN, PACKAGES } from "@/lib/constants";
+import { BOOKING_URL, CARE_PLAN, PACKAGES } from "@/lib/constants";
 
 export function Services() {
   return (
@@ -66,7 +66,7 @@ export function Services() {
                   ))}
                 </ul>
                 <Button
-                  href="#cta"
+                  href={BOOKING_URL}
                   variant={pkg.popular ? "primary" : "secondary"}
                   className="w-full mt-auto"
                 >
@@ -113,7 +113,7 @@ export function Services() {
                   {CARE_PLAN.period}
                 </span>
               </p>
-              <Button href="#cta" variant="outline" className="mt-4 w-full sm:w-auto">
+              <Button href={BOOKING_URL} variant="outline" className="mt-4 w-full sm:w-auto">
                 Add Care Plan
               </Button>
             </div>
